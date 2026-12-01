@@ -8,9 +8,9 @@ Currently an RPA Developer Intern at the Monetary Authority of Singapore.
 
 | Project | What it does | Stack |
 |---|---|---|
-| [Global Macro Radar](https://github.com/andrewneo-dev/Global-Macro-Radar) | Ingests live news from 15+ sources and scores macro themes by velocity and sentiment. [Live demo](https://global-macro-radar-production.up.railway.app/) | FastAPI, PostgreSQL, FAISS, React |
+| [Global Macro Radar](https://github.com/andrewneo-dev/Global-Macro-Radar) | Pulls financial news and economic data on a schedule, scores macro themes by how fast they are heating up, and answers questions through an AI analyst | FastAPI, SQLAlchemy, React, OpenAI API |
 | [Smart Grocery AI](https://github.com/andrewneo-dev/Smart-Grocery-AI) | Scans recipes and receipts, compares prices across Singapore supermarkets and optimises your basket | TypeScript, Next.js, Docker |
-| [Personal Portfolio](https://github.com/andrewneo-dev/personal-portfolio) | My portfolio site | Next.js, Tailwind CSS, Framer Motion |
+| [Personal Portfolio](https://github.com/andrewneo-dev/personal-portfolio) | My portfolio site, live at [andrewneo.dev](https://andrewneo.dev) | Next.js, Tailwind CSS, Framer Motion |
 
 ## Tech stack
 
